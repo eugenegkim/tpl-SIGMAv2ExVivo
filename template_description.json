@@ -1,0 +1,87 @@
+{
+  "Authors": [
+    "Barri\u00e8re DA",
+    "Magalh\u00e3es R",
+    "Novais A",
+    "Marques P",
+    "Selingue E",
+    "Geffroy F",
+    "Marques F",
+    "Cerqueira J",
+    "Sousa JC",
+    "Boumezbeur F",
+    "Bottlaender M",
+    "Jay TM",
+    "Cachia A",
+    "Sousa N",
+    "M\u00e9riaux S"
+  ],
+  "Curators": [
+    "MacNicol E",
+    "Kim E"
+  ],
+  "Identifier": "SIGMAv2ExVivo",
+  "License": "CC-BY 4.0 International. See LICENSE file",
+  "Name": "The ex vivo SIGMA templates and atlases for the Wistar Rat Brain",
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/7829128",
+    "https://doi.org/10.1038/s41467-019-13575-7",
+    "https://doi.org/10.1038/s41592-023-02034-3",
+    "https://doi.org/10.1038/s41598-017-18896-5"
+  ],
+  "Species": "Rattus norvegicus",
+  "TemplateFlowVersion": "1.0.0",
+  "cohort": {
+    "1": {
+      "age": 8,
+      "name": "ex vivo MRI",
+      "units": "week"
+    },
+    "2": {
+      "age": [
+        63,
+        64
+      ],
+      "name": "in vivo PET/CT",
+      "units": "week"
+    }
+  },
+  "res": {
+    "1": {
+      "name": "Ex Vivo T2starw",
+      "origin": [
+        -11.61,
+        -17.6175,
+        -6.96597
+      ],
+      "shape": [
+        260,
+        342,
+        184
+      ],
+      "zooms": [
+        0.09,
+        0.09,
+        0.09
+      ]
+    },
+    "2": {
+      "name": "Ex Vivo DWI",
+      "origin": [
+        -12.75,
+        -15.0,
+        -5.1
+      ],
+      "shape": [
+        104,
+        104,
+        52
+      ],
+      "zooms": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  }
+}
